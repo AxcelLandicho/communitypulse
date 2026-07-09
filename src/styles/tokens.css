@@ -1,0 +1,101 @@
+/* ---------------------------------------------------------------------------
+   CommunityPulse design tokens — "civic gazette" light theme.
+   Warm paper surfaces, ink-navy text, serif display headings: the look of a
+   well-set public document, not a generic dashboard. Data colors follow the
+   validated dataviz palette (light-mode steps). Each journey section carries
+   its own accent via --sec (see theme-* classes).
+--------------------------------------------------------------------------- */
+:root {
+  color-scheme: light;
+
+  /* Surfaces & ink */
+  --page: #f7f5f0;
+  --paper: #fdfcf9;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --ink: #1c2434;
+  --ink-secondary: #4d5a6e;
+  --ink-muted: #8a93a3;
+  --hairline: #e7e3d8;
+  --baseline: #cfc9ba;
+  --ring: rgba(28, 36, 52, 0.08);
+
+  /* Accent (categorical slot 1 — blue, light-mode steps) */
+  --accent: #2a78d6;
+  --accent-strong: #1c5cab;
+  --accent-deep: #104281;
+  --accent-350: #5598e7;
+  --accent-250: #86b6ef;
+  --accent-150: #b7d3f6;
+  --accent-100: #cde2fb;
+  --accent-wash: rgba(42, 120, 214, 0.08);
+
+  /* Secondary hue (aqua) for the Exchange strand */
+  --aqua: #1baf7a;
+  --aqua-deep: #0f8a60;
+  --aqua-wash: rgba(15, 138, 96, 0.09);
+
+  /* Tertiary (violet) for Propose accents */
+  --violet: #5b4bc4;
+  --violet-wash: rgba(91, 75, 196, 0.08);
+
+  /* Warm accent for Learn accents */
+  --amber: #c05621;
+  --amber-wash: rgba(192, 86, 33, 0.09);
+
+  /* Status palette (fixed — icon + label always accompany color) */
+  --status-good: #0ca30c;
+  --status-good-text: #067d06;
+  --status-good-wash: rgba(12, 163, 12, 0.09);
+  --status-warning: #fab219;
+  --status-warning-text: #8a5e00;
+  --status-warning-wash: rgba(250, 178, 25, 0.14);
+  --status-serious: #ec835a;
+  --status-serious-text: #9c3f1c;
+  --status-serious-wash: rgba(236, 131, 90, 0.13);
+  --status-critical: #d03b3b;
+  --status-critical-text: #a32424;
+  --status-critical-wash: rgba(208, 59, 59, 0.09);
+  --status-neutral-text: #4d5a6e;
+  --status-neutral-wash: rgba(28, 36, 52, 0.06);
+
+  /* Section accent — overridden per journey tab by .theme-* classes */
+  --sec: var(--accent);
+  --sec-deep: var(--accent-strong);
+  --sec-wash: var(--accent-wash);
+
+  /* Type */
+  --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+    "Times New Roman", serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8438rem;
+  --fs-base: 0.9375rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.3125rem;
+  --fs-xl: 1.75rem;
+  --fs-hero: 2.5rem;
+
+  /* Shape & elevation */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(28, 36, 52, 0.05);
+  --shadow-md: 0 3px 14px rgba(28, 36, 52, 0.09), 0 1px 3px rgba(28, 36, 52, 0.05);
+  --shadow-lg: 0 18px 44px rgba(28, 36, 52, 0.16);
+  --glow-accent: 0 0 0 1px rgba(42, 120, 214, 0.16), 0 10px 26px rgba(28, 36, 52, 0.1);
+
+  /* Layout */
+  --nav-h: 64px;
+  --content-max: 1160px;
+  --pad-x: 32px;
+  --pad-y: 30px;
+}
+
+@media (max-width: 860px) {
+  :root {
+    --pad-x: 16px;
+    --pad-y: 20px;
+  }
+}

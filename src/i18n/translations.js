@@ -1,0 +1,98 @@
+// Lightweight UI translations for nav + high-visibility labels. English is the
+// source of truth; other languages fall back to English for any missing key.
+// Scope is intentionally the navigation and key chrome — the "showstopper"
+// moment is watching the interface switch language live.
+
+export const languages = [
+  { id: 'en', label: 'English', native: 'English' },
+  { id: 'fil', label: 'Filipino', native: 'Filipino' },
+  { id: 'id', label: 'Bahasa', native: 'Bahasa' },
+  { id: 'bs', label: 'Bosanski', native: 'Bosanski' },
+]
+
+export const translations = {
+  en: {
+    'nav.dashboard': 'Dashboard',
+    'nav.learn': 'Learn',
+    'nav.curriculum': 'Curriculum',
+    'nav.track': 'Track',
+    'nav.propose': 'Propose',
+    'nav.exchange': 'Exchange',
+    'nav.glossary': 'Glossary',
+    'nav.admin': 'Admin',
+    'action.signout': 'Sign out',
+    'action.signin': 'Sign in / Register',
+    'a11y.title': 'Accessibility',
+    'a11y.desc': 'Adjust the display for easier reading.',
+    'a11y.largeText': 'Larger text',
+    'a11y.contrast': 'Higher contrast',
+    'a11y.language': 'Language',
+    'dash.eyebrow': 'Your dashboard',
+    'dash.greeting': 'Good to see you',
+    'landing.starthere': 'Start here',
+  },
+  fil: {
+    'nav.dashboard': 'Dashboard',
+    'nav.learn': 'Matuto',
+    'nav.curriculum': 'Kurikulum',
+    'nav.track': 'Subaybayan',
+    'nav.propose': 'Magmungkahi',
+    'nav.exchange': 'Palitan',
+    'nav.glossary': 'Talasalitaan',
+    'nav.admin': 'Admin',
+    'action.signout': 'Mag-sign out',
+    'action.signin': 'Mag-sign in / Magrehistro',
+    'a11y.title': 'Accessibility',
+    'a11y.desc': 'Ayusin ang display para mas madaling basahin.',
+    'a11y.largeText': 'Mas malaking teksto',
+    'a11y.contrast': 'Mas mataas na kontrast',
+    'a11y.language': 'Wika',
+    'dash.eyebrow': 'Iyong dashboard',
+    'dash.greeting': 'Mabuting makita ka',
+    'landing.starthere': 'Magsimula rito',
+  },
+  id: {
+    'nav.dashboard': 'Dasbor',
+    'nav.learn': 'Belajar',
+    'nav.curriculum': 'Kurikulum',
+    'nav.track': 'Lacak',
+    'nav.propose': 'Usulkan',
+    'nav.exchange': 'Pertukaran',
+    'nav.glossary': 'Glosarium',
+    'nav.admin': 'Admin',
+    'action.signout': 'Keluar',
+    'action.signin': 'Masuk / Daftar',
+    'a11y.title': 'Aksesibilitas',
+    'a11y.desc': 'Sesuaikan tampilan agar lebih mudah dibaca.',
+    'a11y.largeText': 'Teks lebih besar',
+    'a11y.contrast': 'Kontras lebih tinggi',
+    'a11y.language': 'Bahasa',
+    'dash.eyebrow': 'Dasbor Anda',
+    'dash.greeting': 'Senang bertemu Anda',
+    'landing.starthere': 'Mulai di sini',
+  },
+  bs: {
+    'nav.dashboard': 'Kontrolna ploča',
+    'nav.learn': 'Uči',
+    'nav.curriculum': 'Kurikulum',
+    'nav.track': 'Prati',
+    'nav.propose': 'Predloži',
+    'nav.exchange': 'Razmjena',
+    'nav.glossary': 'Pojmovnik',
+    'nav.admin': 'Admin',
+    'action.signout': 'Odjava',
+    'action.signin': 'Prijava / Registracija',
+    'a11y.title': 'Pristupačnost',
+    'a11y.desc': 'Prilagodite prikaz za lakše čitanje.',
+    'a11y.largeText': 'Veći tekst',
+    'a11y.contrast': 'Veći kontrast',
+    'a11y.language': 'Jezik',
+    'dash.eyebrow': 'Vaša kontrolna ploča',
+    'dash.greeting': 'Drago nam je da vas vidimo',
+    'landing.starthere': 'Počnite ovdje',
+  },
+}
+
+export function translate(lang, key) {
+  return translations[lang]?.[key] ?? translations.en[key] ?? key
+}
